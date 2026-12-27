@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>For Bubu</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500&family=La+Belle+Aurore&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="petals" aria-hidden="true"></canvas><div id="grain" aria-hidden="true"></div>
+<button id="music" aria-pressed="false">Play music</button>
+<main>
+<section id="open" class="screen on"><h1 id="hello" aria-live="polite"></h1><button class="btn glow" id="enter">ENTER THE WORLD ♡</button></section>
+<section id="story" class="screen">
+ <div id="progress" role="progressbar" aria-label="Story progress" aria-valuemin="1" aria-valuemax="5"><i></i></div>
+ <article id="chapter"></article>
+ <nav><button class="btn" id="prev">PREVIOUS</button><span id="count"></span><button class="btn" id="next">NEXT CHAPTER</button></nav>
+</section>
+<section id="keep" class="screen">
+ <div class="env-wrap"><button id="envelope" aria-expanded="false"><span class="flap"></span><span class="seal">♡</span><span class="to">Something I wanted to tell you...</span></button><div id="letter" hidden></div></div>
+ <h2>Our scrapbook</h2><p>Every chapter, pressed between pages. Tap one to revisit it.</p><div id="book"></div><div id="photos"></div>
+ <h2>Little Things I Love</h2><div id="things"></div>
+ <div class="play">
+  <div><button id="heart" aria-label="Grow the heart">♥</button><p id="heartText">Tap the heart.</p></div>
+  <div><p id="days" class="big"></p><p>Days of knowing you</p><label>since <input type="date" id="since"></label></div>
+  <div><button class="btn" id="miss">CLICK IF YOU MISS ME</button><button class="secret star" data-s="star" aria-label="A secret star">✦</button></div>
+ </div>
+ <button class="btn glow" id="finish">One last thing</button>
+</section>
+<section id="final" class="screen"><h2>And that's how my favourite notification became my favourite person. ♡</h2><p>Thank you for being part of my story, Bubu.</p><button class="btn" id="again">READ OUR STORY AGAIN ♡</button></section>
+</main>
+<div id="note" role="status"></div>
+<script src="script.js"></script></body></html>
